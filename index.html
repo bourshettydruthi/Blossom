@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blossom — Event Management</title>
+
+  <!-- Modern font -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Simple top navigation used across pages -->
+  <header class="topbar">
+    <div class="brand">Blossom</div>
+    <nav class="nav-actions">
+      <button id="nav-home" class="link-btn">Home</button>
+      <button id="btn-signup" class="primary-btn">Sign Up</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- PAGE 1 - Landing / Home -->
+    <section id="page1" class="page active">
+      <div class="hero">
+        <div class="hero-content">
+          <h1 class="title">Blossom</h1>
+          <p class="tagline">We design memorable moments.</p>
+          <div class="hero-cta">
+            <button id="signup-cta" class="primary-btn large">Sign Up</button>
+            <button id="explore-cta" class="ghost-btn">Explore Events</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2 - Event Showcase + User Info -->
+    <section id="page2" class="page">
+      <div class="section-inner">
+        <h2 class="section-title">Event Showcase</h2>
+        <div class="showcase">
+          <img src="images/page2.jpeg" alt="Event showcase" class="showcase-img">
+          <div class="showcase-desc">
+            <p>Blossom organizes elegant events tailored to your taste. From intimate gatherings to grand ceremonies, we handle planning, decor, and coordination with care and creativity.</p>
+          </div>
+        </div>
+
+        <form id="info-form" class="form-card">
+          <h3>Get started — your details</h3>
+          <label class="form-group">
+            <span>Name</span>
+            <input type="text" id="name" placeholder="Your name" required>
+          </label>
+          <label class="form-group">
+            <span>Email</span>
+            <input type="email" id="email" placeholder="xyz@gmail.com" required>
+          </label>
+          <label class="form-group">
+            <span>Phone Number</span>
+            <input type="tel" id="phone" placeholder="+91 000 000 0000" required>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="primary-btn">Submit</button>
+            <button type="button" id="back-to-home" class="ghost-btn">Back</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PAGE 3 - Events Organized by Blossom -->
+    <section id="page3" class="page">
+      <div class="section-inner">
+        <h2 class="section-title">Events Organized by Blossom</h2>
+        <div class="grid events-grid">
+
+          <!-- Repeatable event card -->
+          <article class="event-card">
+
+  <div class="card-images">
+    <img src="images/pic11.jpeg" alt="">
+    <img src="images/pic12.jpeg" alt="">
+    <img src="images/pic13.jpeg" alt="">
+    <img src="images/pic14.jpeg" alt="">
+  </div>
+
+  <div class="card-body">
+    <h3>Festival Events</h3>
+    <p>Colorful, cultural, and full of life — we design festival experiences with authenticity.</p>
+  </div>
+
+</article>
+
+
+<article class="event-card">
+
+  <div class="card-images">
+    <img src="images/pic21.jpeg" alt="">
+    <img src="images/pic22.jpeg" alt="">
+    <img src="images/pic23.jpeg" alt="">
+    <img src="images/pic24.jpeg" alt="">
+  </div>
+
+  <div class="card-body">
+    <h3>Birthday Events</h3>
+    <p>Personalized themes, fun activities, and memorable decorations for every age.</p>
+  </div>
+
+</article>
+
+
+<article class="event-card">
+
+  <div class="card-images">
+    <img src="images/pic31.jpeg" alt="">
+    <img src="images/pic32.jpeg" alt="">
+    <img src="images/pic33.jpeg" alt="">
+    <img src="images/pic34.jpeg" alt="">
+  </div>
+
+  <div class="card-body">
+    <h3>Pre Wedding Events</h3>
+    <p>Elegant setups for intimate or grand celebrations at house, honoring milestones.</p>
+  </div>
+
+</article>
+
+
+<article class="event-card">
+
+  <div class="card-images">
+    <img src="images/pic41.jpeg" alt="">
+    <img src="images/pic42.jpeg" alt="">
+    <img src="images/pic43.jpeg" alt="">
+    <img src="images/pic44.jpeg" alt="">
+  </div>
+
+  <div class="card-body">
+    <h3>Housewarming Events</h3>
+    <p>Warm, cozy, divine arrangements to welcome friends and family into your new home.</p>
+  </div>
+
+</article>
+
+
+<article class="event-card">
+
+  <div class="card-images">
+    <img src="images/pic6.jpeg" alt="">
+  </div>
+
+  <div class="card-body">
+    <h3>Social Gatherings</h3>
+    <p>Family & Friends parties, reunions, and social mixers crafted with detail and warmth.</p>
+  </div>
+</article>
+<article class="event-card">
+
+  <div class="card-images">
+    <img src="images/page2.jpeg" alt="">
+    <img src="images/pic52.jpeg" alt="">
+    <img src="images/pic53.jpeg" alt="">
+    <img src="images/pic54.jpeg" alt="">
+  </div>
+
+  <div class="card-body">
+    <h3>college Events</h3>
+    <p>Organized and coordinated college events such as fresher's parties and farewell functions, managing planning, teamwork, and smooth execution</p>
+  </div>
+
+</article>
+<div class="form-actions" style="margin-top:2rem;">
+          <button id="to-booking" class="primary-btn">Continue</button>
+          <button id="to-page2" class="ghost-btn">Back</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4 - Event Booking Form -->
+    <section id="page4" class="page">
+      <div class="section-inner">
+        <h2 class="section-title">Event Booking</h2>
+        <form id="booking-form" class="form-card">
+          <label class="form-group">
+            <span>Category</span>
+            <select id="booking-category" required>
+              <option value="">Choose a category</option>
+              <option>Birthday</option>
+              <option>Anniversary</option>
+              <option>Festival Event</option>
+              <option>Housewarming</option>
+              <option>Pre Wedding ceremonies</option>
+              <option>Corporate Event</option>
+              <option>Social Gathering</option>
+            </select>
+          </label>
+
+          <label class="form-group">
+            <span>Preferred Date</span>
+            <input type="date" id="pref-date">
+          </label>
+
+          <label class="form-group">
+            <span>Budget (INR)</span>
+            <input type="number" id="budget" min="0" placeholder="e.g. 2000">
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="primary-btn">Submit</button>
+            <button type="button" id="back-to-events" class="ghost-btn">Back</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PAGE 5 - Customization Page -->
+    <section id="page5" class="page">
+      <div class="section-inner">
+        <h2 class="section-title">Customization Options</h2>
+
+        <form id="customize-form" class="form-card">
+          <div class="custom-section">
+            <h4>Color Theme</h4>
+            <div class="color-options" id="color-options">
+              <button type="button" class="color-swatch" data-color="#FBE8EB" style="background:#d7354d;"></button>
+              <button type="button" class="color-swatch" data-color="#E8F7F2" style="background:#d06b2c;"></button>
+              <button type="button" class="color-swatch" data-color="#FFF4E6" style="background:#e49d41;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#d1cd71;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#69dc5f;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#68e1d5;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#909ce0;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#bb6bc9;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#e772d6;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#eb5b95;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#c84352;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#0a0101;"></button>
+              <button type="button" class="color-swatch" data-color="#E8EAF6" style="background:#fbfbfb;"></button>
+              
+            </div>
+          </div>
+
+          <div class="custom-section" id="decoration-options">
+            <h4>Decoration Options</h4>
+            <div id="decoration-checkboxes">
+              <!-- Will be populated by JS based on category selection in earlier step. -->
+              <label class="checkbox"><input type="checkbox" value="flowers"> Specified Flowers</label>
+              <label class="checkbox"><input type="checkbox" value="balloons"> Extra Balloons</label>
+              <label class="checkbox"><input type="checkbox" value="lights"> Special Lights</label>
+              <label class="checkbox"><input type="checkbox" value="lights"> Table decor</label>
+              <label class="checkbox"><input type="checkbox" value="lights"> Special Lights</label>
+              <label class="checkbox"><input type="checkbox" value="lights"> Additional Lighting</label>
+              
+            </div>
+          </div>
+
+          <div class="custom-section">
+            <h4>Custom Request</h4>
+            <textarea id="custom-req" rows="4" placeholder="Tell us anything extra you'd like..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="primary-btn">Submit</button>
+            <button type="button" id="back-to-booking" class="ghost-btn">Back</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PAGE 6 - Partners Page -->
+    <section id="page6" class="page">
+      <div class="section-inner partners">
+        <h2 class="section-title">Partners</h2>
+        <div class="partners-list">
+          <h3>Partnered Hotels & Cafes</h3>
+          <p class="muted">We work with a curated list of hotels and cafes for events of all sizes.</p>
+
+          <h3 style="margin-top:1.5rem;">Vendors</h3>
+          <ul class="vendor-list">
+            <li>Decorators</li>
+            <li>Caterers</li>
+            <li>Photographers</li>
+            <li>Sound & AV</li>
+          </ul>
+        </div>
+
+        <div class="form-actions" style="margin-top:2rem;">
+          <button id="to-thanks" class="primary-btn">Continue</button>
+          <button id="back-to-custom" class="ghost-btn">Back</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 7 - Thank You Page -->
+    <section id="page7" class="page">
+      <div class="section-inner thankyou">
+        <h2>Thank you for visiting our website.</h2>
+        <p class="muted">We appreciate your interest. Our team will reach out soon.</p>
+
+        <div class="contact-card">
+          <h3>Contact Us</h3>
+          <p><strong>Email:</strong> BlossomEvents@gmail.com</p>
+          <p><strong>Phone:</strong> +91 6301188036</p>
+          <p><strong>Location:</strong> Blossom events, New malakpet palton, Hyderabad 500036</p>
+        </div>
+
+        <div style="margin-top:1.5rem;">
+          <button id="to-home" class="primary-btn">Back to Home</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>©️ <span id="year"></span> Blossom • Designed with care</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

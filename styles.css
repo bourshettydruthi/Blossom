@@ -1,0 +1,183 @@
+/* Blossom — styles.css
+   Clean modern styling, soft palette, responsive layout
+   Uses Flexbox and Grid. Comments explain sections. */
+
+:root{
+  --bg:#e6bcf3;
+  --card:#c099e4;
+  --muted:#04174d;
+  --brand:#680f9b; /* soft blue */
+  --accent:#0d0110; /* soft pink */
+  --glass: rgba(219, 166, 242, 0.969);
+  --radius:14px;
+  --shadow: 0 8px 30px rgba(30,30,50,0.06);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#FBFBFC 0%,#be96e4 #F7F9FC 100%);color:#1E2430}
+
+/* Top navigation */
+.topbar{
+  display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;position:sticky;top:0;background:transparent;z-index:10
+}
+.brand{font-weight:800;font-size:1.15rem;letter-spacing:0.6px;color:var(--brand)}
+.nav-actions{display:flex;gap:.6rem}
+.link-btn{background:transparent;border:none;color:var(--muted);padding:.5rem .7rem;border-radius:8px;cursor:pointer}
+.primary-btn{background:var(--brand);color:rgb(233, 227, 235);border:none;padding:.7rem 1rem;border-radius:10px;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s ease, box-shadow .15s ease}
+.primary-btn:hover{transform:translateY(-3px)}
+.ghost-btn{background:transparent;border:1px solid rgba(30,36,48,0.06);padding:.6rem .9rem;border-radius:10px;cursor:pointer;color:var(--muted)}
+.large{padding:1rem 1.4rem;font-size:1.05rem}
+
+.container{max-width:1100px;margin:1rem auto;padding:1rem}
+.page{display:none}
+.page.active{display:block}
+
+/* Full page background image */
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background-image:url("images/homepage.jpeg");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  height:70vh;
+  border-radius:16px;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:transparent; /* important */
+}
+
+.hero-content{
+  text-align:center;
+  color:white;
+  padding:2rem;
+}
+
+.title{
+  font-family:'Great Vibes', cursive;
+  font-size:10.0rem;
+  margin:0;
+  color:#6b3fa0;
+  
+  letter-spacing:4px;
+}
+.tagline{
+  margin-top:.4rem;
+  font-style:italic;
+  color:#444;
+}
+.hero-cta{
+  margin-top:1.3rem;
+  display:flex;
+  gap:1rem;
+  justify-content:center;
+}
+
+/* General section inner */
+.section-inner{background:var(--card);padding:1.25rem;border-radius:12px;box-shadow:var(--shadow)}
+.section-title{margin-top:0}
+
+/* Showcase */
+.showcase{display:flex;flex-direction:column;gap:1rem}
+.showcase-img{width:100%;height:auto;border-radius:10px;object-fit:cover}
+.showcase-desc{color:var(--muted)}
+
+/* Forms */
+.form-card{display:flex;flex-direction:column;gap:.8rem;padding:1rem;margin-top:1rem;background:linear-gradient(180deg, rgba(250,250,255,0.9), rgba(255,255,255,0.7));border-radius:12px}
+.form-group{display:flex;flex-direction:column;gap:.25rem}
+.form-group input,.form-group select,.form-card textarea{padding:.65rem .75rem;border-radius:10px;border:1px solid rgba(30,36,48,0.06);outline:none}
+.form-card textarea{resize:vertical}
+.form-actions{
+display:flex;
+gap:0.7rem;
+justify-content:flex-end;
+align-items:center;
+}
+
+/* Events grid */
+/* Events grid */
+.events-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem
+}
+
+.event-card{
+  background:var(--card);
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column
+}
+
+/* 4 images layout inside card */
+.card-images{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5px;
+}
+
+.card-images img{
+  width:100%;
+  height:120px;
+  object-fit:cover;
+  border-radius:6px;
+}
+
+.card-body{
+  padding:.8rem
+}
+
+.card-body h3{
+  margin:.2rem 0
+}
+
+.card-body p{
+  margin:0;
+  color:var(--muted);
+  font-size:.95rem
+}
+/* Partners */
+.partners{display:flex;flex-direction:column;gap:1rem}
+.vendor-list{list-style:disc;margin-left:1.25rem;color:var(--muted)}
+
+/* Thank you */
+.thankyou{text-align:center}
+.contact-card{background:var(--glass);padding:1rem;border-radius:12px;display:inline-block}
+.muted{color:var(--muted)}
+
+/* Color swatches */
+.color-options{display:flex;gap:.6rem}
+.color-swatch{width:42px;height:42px;border-radius:8px;border:2px solid rgba(255,255,255,0.6);cursor:pointer}
+.color-swatch.active{outline:3px solid rgba(0,0,0,0.06);transform:scale(1.05)}
+.checkbox{display:inline-flex;align-items:center;gap:.5rem;margin-right:1rem}
+
+/* Footer */
+.footer{text-align:center;padding:2rem;color:var(--muted)}
+
+/* Responsive rules */
+@media (max-width:980px){
+  .events-grid{grid-template-columns:repeat(2,1fr)}
+  .title{font-size:3rem}
+}
+@media (max-width:640px){
+  .topbar{padding:.7rem .9rem}
+  .events-grid{grid-template-columns:1fr}
+  .hero{height:55vh}
+  .title{font-size:2.4rem}
+  .container{padding:.6rem}
+}
+
+/* Small helpers */
+.hidden{display:none}
+.center{display:flex;align-items:center;justify-content:center}
